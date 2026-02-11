@@ -15,7 +15,7 @@
 			"/Game/Aberration/Dinos/LanternGoat/LanternGoat_Character_BP.LanternGoat_Character_BP_C",
 			"/Game/Packs/Steampunk/Dinos/JumpingSpider/JumpingSpider_Character_BP.JumpingSpider_Character_BP_C",
 			"/Game/Packs/Wasteland/Vehicles/Car/Car_Vehicle_BP.Car_Vehicle_BP_C",
-			"/Game/Packs/Wasteland/Dinos/Doggo/Doggo_Character_BP.Doggo_Character_BP",
+			"/Game/Packs/Wasteland/Dinos/Doggo/Doggo_Character_BP.Doggo_Character_BP_C",
 			"/Game/Packs/Steampunk/Dinos/Zeppelin/Zeppelin_Character_BP.Zeppelin_Character_BP_C",
 			"/Game/ASA/Dinos/Cat/CAT_Character_BP.CAT_Character_BP"
 		],
@@ -23,7 +23,7 @@
 			{
 				"weekforoptions": [
 					{
-						"dino": "/Game/Aberration/Dinos/Basilisk/Basilisk_Character_BP.Basilisk_Character_BP",
+						"dino": "/Game/Aberration/Dinos/Basilisk/Basilisk_Character_BP.Basilisk_Character_BP_C",
 						"chancetodrop": 1
 					},
 					{
@@ -31,7 +31,7 @@
 						"chancetodrop": 1
 					},
 					{
-						"dino": "/Game/Aberration/Dinos/Crab/Crab_Character_BP.Crab_Character_BP",
+						"dino": "/Game/Aberration/Dinos/Crab/Crab_Character_BP.Crab_Character_BP_C",
 						"chancetodrop": 1
 					},
 					{
@@ -39,7 +39,7 @@
 						"chancetodrop": 1
 					},
 					{
-						"dino": "/Game/Aberration/Dinos/CaveWolf/CaveWolf_Character_BP.CaveWolf_Character_BP",
+						"dino": "/Game/Aberration/Dinos/CaveWolf/CaveWolf_Character_BP.CaveWolf_Character_BP_C",
 						"chancetodrop": 1
 					},
 					{
